@@ -7,14 +7,82 @@ Welcome to my portfolio repository! With over 9 years of experience in process i
 You can view or download my resume [here](assets/Resume%20-%20Shijo_Lal_Updated.pdf).
 You can view or download my detailed projects portfolio [here](assets/Portfolio%20-%20Shijo_Lal.pdf).
 
-## 🛠️ Core Skills & Certifications
-- Lean Six Sigma Black Belt - Certified  
-- Supply Chain Analytics  
-- ERP Tools: Zoho, SAP B1  
-- Inventory & Warehouse Optimization  
-- Network Optimization & Solver Modeling (Excel, Power BI)  
-- Program & Project Management (Hoshin, PMP principles, Monday.com, Jira)  
-- Cross-Functional Stakeholder Management  
+## 🛠️ Core Skills & Services
+Operational Excellence
+•	Business Process Assessment 
+•	Process Mapping (As-Is & To-Be) 
+•	Lean Six Sigma (DMAIC) 
+•	KPI Framework Design 
+•	Root Cause Analysis 
+•	SOP Development 
+
+Supply Chain Transformation
+•	Inventory Optimization 
+•	Warehouse Operations Improvement 
+•	Distribution Network Assessment 
+•	Logistics Process Optimization 
+•	Order Fulfilment Improvement 
+
+Continuous Improvement
+•	Lean Deployment 
+•	Kaizen Facilitation 
+•	Waste Elimination 
+•	Performance Review Frameworks 
+•	Operational Governance 
+
+Analytics
+•	Excel Dashboards 
+•	Power BI Dashboards 
+•	KPI Reporting 
+•	Process Analytics 
+•	Performance Monitoring
+
+## 📄 Business Probelms Solved
+✔ High Operating Costs
+✔ Inventory Carrying Costs
+✔ Warehouse Inefficiencies
+✔ Poor KPI Visibility
+✔ Manual Processes
+✔ Delayed Order Fulfilment
+✔ Process Variability
+✔ Lack of Continuous Improvement Culture
+
+## 🛠️ Engagement Models
+1.	Diagnostic Assessment (2–3 weeks)
+2.	Improvement Roadmap (4–6 weeks)
+3.	Implementation Support (2–6 months)
+4.	Interim / Contract Operational Excellence Leadership
+5.	Executive Coaching & Lean Workshops
+
+## 🧰 Business Impacts
+•	Delivered $100K+ annual operational savings through Operational Excellence initiatives. 
+•	Reduced operating costs by 20% through process optimization. 
+•	Reduced manual effort by 40% by implementing GRN automation and scan-based billing. 
+•	Improved order fulfilment speed by 25%. 
+•	Improved operational productivity by 15% through Lean Six Sigma initiatives. 
+•	Reduced inventory carrying costs by 10–12% through inventory optimization.
+
+## 🛠️ Methodology
+Discover
+• Understand business objectives
+• Map current processes
+• Collect baseline data
+
+Diagnose
+• Identify waste and root causes
+• Prioritize improvement opportunities
+
+Design
+• Develop future-state processes
+• Build implementation roadmap
+
+Deliver
+• Execute improvements
+• Track KPIs and benefits
+
+Sustain
+• Standardize processes
+• Governance, audits, and continuous improvement
 
 ## 🚀 Portfolio of Projects
 
@@ -51,8 +119,10 @@ You can view or download my detailed projects portfolio [here](assets/Portfolio%
 - CX: NPS, CSAT, VOC, Journey Mapping  
 
 ## 📫 Contact
-- 📍 Location: Open to roles in Bengaluru & Hyderabad - Onsite, Hybrid & Remote roles (Pan-India & Global)  
-- 🔗 LinkedIn: [linkedin.com/in/shijo-lal32a088114](https://www.linkedin.com/in/shijo-lal32a088114/)
+📍 Open to: Permanent roles, Contract assignments, Interim leadership, Advisory work
+📍 Location: Onsite, Hybrid & Remote roles – Pan-India & Global (Remote)
+🔗 Email: shijoreubenlal@gmail.com 
+🔗 LinkedIn: www.linkedin.com/in/shijo-lal32a088114/
 
 ---
 
